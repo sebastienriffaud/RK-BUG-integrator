@@ -1,4 +1,4 @@
-# RK-BUG for matrix differential equations
+# RK-BUG integrator for matrix differential equations
 
 This repository contains a MATLAB implementation of explicit Runge--Kutta methods and their corresponding RK-BUG integrators for matrix differential equations.
 

@@ -1,28 +1,19 @@
-function F = lyapunov(X,L,C,theta)
-%LYAPUNOV Right-hand side of the Lyapunov equation.
-%   F = LYAPUNOV(X,L,C,theta) evaluates the affine operator
+function F = lyapunov(X, L, C, theta)
+%LYAPUNOV Right-hand side of the differential Lyapunov equation.
+%   F = LYAPUNOV(X,L,C,theta) evaluates
 %
-%       F = L*X + X*L + theta*C.
+%       F(X) = L*X + X*L + theta*C.
 %
 %   Inputs
 %   ------
-%   X : matrix
-%       Current matrix state.
-%
-%   L : matrix
-%       Discrete linear operator.
-%
-%   C : matrix
-%       Forcing matrix.
-%
-%   theta : scalar
-%       Scaling parameter.
+%   X     : matrix, current state.
+%   L     : matrix, discrete linear operator.
+%   C     : matrix, forcing term.
+%   theta : scalar, forcing amplitude.
 %
 %   Output
 %   ------
-%   F : matrix
-%       Value of the right-hand side at X.
+%   F     : matrix, right-hand side evaluated at X.
 
-F = L*X+X*L+theta*C;
-
+    F = L*X+X*L+theta*C;
 end

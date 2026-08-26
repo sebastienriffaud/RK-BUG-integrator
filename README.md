@@ -12,9 +12,8 @@ Methods*, Journal of Scientific Computing **107**, 102 (2026),
 [doi:10.1007/s10915-026-03317-5](https://doi.org/10.1007/s10915-026-03317-5).
 
 If you use this code, please cite the article above. The code implements the
-RK-BUG integrator (Algorithm 2) and numerical experiments for three numerical
-experiments from Section 4: Allen--Cahn, Lyapunov, and discrete nonlinear
-Schrödinger (DNLS).
+RK-BUG integrator (Algorithm 2) and numerical experiments from Section 4: 
+Allen--Cahn, Lyapunov, and discrete nonlinear Schrödinger (DNLS).
 
 ## Contents
 
